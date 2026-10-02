@@ -106,7 +106,7 @@ const HomePage: React.FC = () => {
           <ReactRouterDOM.Link to="/potato-clicker" className="game-box">
             <div className="bg-white border-2 border-gray-200 rounded-lg p-8 md:p-12 text-center transition-transform duration-200 shadow-md hover:scale-105 hover:border-black hover:shadow-xl cursor-pointer h-full">
               <h2 className="mb-4 text-2xl md:text-3xl text-black">Potato Clicker</h2>
-              <p className="text-base md:text-lg text-black">Click the potato (aloo) 10,000 times to win!</p>
+              <p className="text-base md:text-lg text-black">Click the potato (aloo) 1,000 times to win!</p>
             </div>
           </ReactRouterDOM.Link>
         </div>

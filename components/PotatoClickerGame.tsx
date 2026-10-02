@@ -5,7 +5,7 @@ import * as ReactRouterDOM from 'react-router-dom';
 
 const PotatoClickerGame: React.FC = () => {
   const [clicks, setClicks] = useState(0);
-  const targetClicks = 10000;
+  const targetClicks = 1000;
 
   const handlePotatoClick = () => {
     if (clicks < targetClicks) {
@@ -25,7 +25,7 @@ const PotatoClickerGame: React.FC = () => {
         <h1 className="text-6xl sm:text-8xl mb-6 font-dancing-script font-bold text-amber-900 drop-shadow-md">
           Potato Clicker
         </h1>
-        <div className={`text-4xl sm:text-5xl mb-8 font-mono font-bold transition-all duration-300 ${clicks >= 5000 ? 'text-orange-600 scale-110' : 'text-amber-800'}`}>
+        <div className={`text-4xl sm:text-5xl mb-8 font-mono font-bold transition-all duration-300 ${clicks >= targetClicks / 2 ? 'text-orange-600 scale-110' : 'text-amber-800'}`}>
           {clicks.toLocaleString()} <span className="text-2xl opacity-50">/ {targetClicks.toLocaleString()}</span>
         </div>
       </div>
@@ -69,7 +69,7 @@ const PotatoClickerGame: React.FC = () => {
 
       {isWinner && (
         <div className="mt-8 text-amber-800 font-black text-xl bg-amber-200 px-6 py-2 rounded-full shadow-inner">
-          Total Harvested Power: 10,000
+          Total Harvested Power: 1,000
         </div>
       )}
     </div>
